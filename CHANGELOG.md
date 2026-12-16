@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.9.3](https://github.com/rudderlabs/rudder-workflow-engine/compare/v0.9.2...v0.9.3) (2026-12-16)
+
+
+### Miscellaneous
+
+* **ci:** configure dependabot cooldowns and workflow timeouts ([#313](https://github.com/rudderlabs/rudder-workflow-engine/issues/313)) ([a2ffcc7](https://github.com/rudderlabs/rudder-workflow-engine/commit/a2ffcc7d526327cba09b3bafad06c9d43f1a1ca4))
+* **deps-dev:** bump the npm-development group with 3 updates ([#319](https://github.com/rudderlabs/rudder-workflow-engine/issues/319)) ([40a0ae6](https://github.com/rudderlabs/rudder-workflow-engine/commit/40a0ae620601dd4b822ecff1c0f1bb43e37c11cc))
+* **deps:** bump jsonata ([f67abb8](https://github.com/rudderlabs/rudder-workflow-engine/commit/f67abb8fd770298afa78547cea18683ffc3d501c))
+* **deps:** bump jsonata from 2.2.1 to 2.3.2 in the npm-production group ([#318](https://github.com/rudderlabs/rudder-workflow-engine/issues/318)) ([f67abb8](https://github.com/rudderlabs/rudder-workflow-engine/commit/f67abb8fd770298afa78547cea18683ffc3d501c))
+* **deps:** bump the npm_and_yarn group across 1 directory with 10 updates ([#311](https://github.com/rudderlabs/rudder-workflow-engine/issues/311)) ([90c1a8c](https://github.com/rudderlabs/rudder-workflow-engine/commit/90c1a8c8a25e51cafbee744ac26dafb8bdd7a330))
+* trigger releases for chore commits ([#312](https://github.com/rudderlabs/rudder-workflow-engine/issues/312)) ([8767aa1](https://github.com/rudderlabs/rudder-workflow-engine/commit/8767aa114a79d52a6671c83d5f27c25cddc8fa3a))
+
 ## [0.9.2](https://github.com/rudderlabs/rudder-workflow-engine/compare/v0.9.1...v0.9.2) (2026-12-16)
 
 
