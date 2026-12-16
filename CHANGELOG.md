@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.2](https://github.com/rudderlabs/rudder-workflow-engine/compare/v0.9.1...v0.9.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* upgrade json-template-engine to 0.20.1 ([#309](https://github.com/rudderlabs/rudder-workflow-engine/issues/309)) ([7a7e74b](https://github.com/rudderlabs/rudder-workflow-engine/commit/7a7e74b68c7655cf234471901e37e4cf3cbc19db))
+
 ## [0.9.1](https://github.com/rudderlabs/rudder-workflow-engine/compare/v0.9.0...v0.9.1) (2026-08-28)
 
 
