@@ -74,9 +74,20 @@
     "@aws-crypto/sha256-js": "^5.2.0",
     "@rudderstack/json-template-engine": "^0.20.1",
     "jsonata": "^2.2.1",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "object-sizeof": "^2.6.5",
-    "yaml": "^2.6.0"
+    "yaml": "^2.9.1"
+  },
+  "overrides": {
+    "ajv@6": "^6.15.0",
+    "diff@4": "^4.0.4",
+    "minimatch@3": "^3.1.4",
+    "minimatch@5": "^5.1.8",
+    "picomatch@2": "^2.3.2",
+    "qs": "^6.16.1",
+    "semver@5": "^5.7.3",
+    "semver@6": "^6.3.2",
+    "semver@7": "^7.8.6"
   },
   "lint-staged": {
     "*.ts": [
