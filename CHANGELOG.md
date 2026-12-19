@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.9.4](https://github.com/rudderlabs/rudder-workflow-engine/compare/v0.9.3...v0.9.4) (2026-12-19)
+
+
+### Miscellaneous
+
+* **deps:** remove unused husky dependency ([#323](https://github.com/rudderlabs/rudder-workflow-engine/issues/323)) ([30b5921](https://github.com/rudderlabs/rudder-workflow-engine/commit/30b59215bba6265ca8262798af8f26d1e1a82df8))
+* **deps:** update npm dependencies ([#314](https://github.com/rudderlabs/rudder-workflow-engine/issues/314)) ([22171bf](https://github.com/rudderlabs/rudder-workflow-engine/commit/22171bf8c1429c15ffd02d154881e6000c7c0fdd))
+
 ## [0.9.3](https://github.com/rudderlabs/rudder-workflow-engine/compare/v0.9.2...v0.9.3) (2026-12-16)
 
 
